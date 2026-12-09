@@ -1059,20 +1059,6 @@
       "homepage": "https://growthbook.io"
     },
     {
-      "name": "browser-use",
-      "displayName": "Browser Use",
-      "description": "Give Claude a real browser — your Chrome or a Browser Use Cloud browser. Use it whenever a task involves a website or web app: browsing, scraping and data extraction, filling forms, testing sites, taking screenshots, automating web workflows.",
-      "category": "automation",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/browser-use/plugins.git",
-        "path": "browser-use",
-        "ref": "main",
-        "sha": "a25f0a262928bcbb62071432636d943ed9f2b6aa"
-      },
-      "homepage": "https://browser-use.com"
-    },
-    {
       "name": "gitkraken",
       "displayName": "GitKraken",
       "description": "Gives Claude access to your real Git and project context: commits, branches, pull requests, and issues across every repo you work in. Works with GitHub, GitLab, Azure DevOps, Bitbucket, and Jira.",
